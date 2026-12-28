@@ -12,8 +12,10 @@ Users log in via the Company Login UserForm (Admin or user1).
 Step 2: Automated Folder Prompt
 Upon login, the macro creates the Daily consolidation folder on the Desktop and prompts the user to place raw input files inside it.
 <img width="424" height="171" alt="image" src="https://github.com/user-attachments/assets/fcad7175-aa96-4b4a-8578-fb0471abe408" />
+<img width="89" height="95" alt="image" src="https://github.com/user-attachments/assets/1ef2d331-2ddd-4fff-86da-c9097bceaa4c" />
+<img width="322" height="64" alt="image" src="https://github.com/user-attachments/assets/c45b3490-1189-46f5-b1ed-a286294d1b6d" />
 
-Step 3: Load Data & Dynamic Column Selection
+Step 3: Load Data & Dynamic Columns
 Clicking Load / Reset validates the column headers across all files and dynamically generates checkboxes on the Company Dashboard for every available column.
 <img width="317" height="86" alt="image" src="https://github.com/user-attachments/assets/bc61ecde-dd32-41e8-8278-fde347cb2a83" />
 <img width="369" height="278" alt="image" src="https://github.com/user-attachments/assets/a5fa01e9-e805-4ead-a30b-280fce411afe" />
